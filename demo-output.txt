@@ -1,0 +1,9 @@
+Sending six quick requests from 127.0.0.1 to the proxy
+Request 1: Backend 1 (HTTP 200)
+Request 2: Backend 2 (HTTP 200)
+Request 3: Backend 1 (HTTP 200)
+Request 4: Backend 2 (HTTP 200)
+Request 5: Backend 1 (HTTP 200)
+Request 6: Too Many Requests (HTTP 429)
+Waiting one second for a token to refill
+Request 7: Backend 2 (HTTP 200)
